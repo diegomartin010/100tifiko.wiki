@@ -3,8 +3,7 @@ Primeramente usted debera crear un archivo y nombrarlo, por ejemplo, como
 `nuevaCarrera.json`
 
 ## 1) Cargar los datos.
-Respetando la estructura marcada a continuacion.
-https://raw.githubusercontent.com/diegomartin010/100tifiko/master/pruebaJSON/jsonVacio.json
+Respetando la estructura marcada a continuacion. [Estructura](https://raw.githubusercontent.com/diegomartin010/100tifiko/master/pruebaJSON/jsonVacio.json)
 .
 Basicamente usted tiene que copiar esta estructura y pegarlo en el archivo.
 
