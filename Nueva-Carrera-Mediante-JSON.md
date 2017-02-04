@@ -33,6 +33,10 @@ Y para el campo "Correlatividades"
 ### Nota:
 Estos valores pueden ser luego cargados manualmente en las opciones de administrador, y editados.
 
+## 4) Cargar el Archivo en la aplicación:
+
+Utilizando el formulario de carga de archivo en los menúes de administrador, se procederá a crear la nueva carrera.
+
 ## Para ejemplos completos:
 
 
